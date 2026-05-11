@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Sistema de Colas</title>
+
+</head>
+<body>
+    
+    <div class="contenedor-principal">
+        <div class="columna-izquierda">
+            <h1> Sistema de Administración de Colas</h1>
+            <div id="panelEntrada" class="panel-entrada">
+            <input type="text" id="nombreInput" placeholder="Ingrese nombre del cliente">
+            <button onclick="anotar()">Anotar</button>
+            <button onclick="atender()">Atender Siguiente</button>
+             
+        </div>
+        <div class="contenedor-botones">
+            <button onclick="reiniciar()">Reiniciar Día</button>
+            <br><br>
+            <button id="btnPausa" onclick="togglePausa()">Pausar Entrada</button>
+        <!-- Botón de pausa fuera del panel -->
+        </div>
+        </div>
+        <div class="columna-derecha">
+            
+            
+            <!-- Panel de entrada con pausa -->
+
+            <!-- Visor de atención -->
+            <div id="visor" class="visor-atencion">---</div>
+            <br>
+            <h1>Personas en espera: <span id="contador">0</span></h1>
+            <br>
+
+            <!-- Lista de espera -->
+            <div class="lista-espera">
+                <h3>Lista de Espera</h3>
+                <ul id="listaClientes"></ul>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

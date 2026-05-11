@@ -1,0 +1,113 @@
+
+.contenedor-principal {
+    display: flex;
+    height: 100vh;    /* Altura completa pantalla */
+    gap: 0;           /* Sin espacio entre columnas */
+    margin: 0;        /* Sin margen central */
+    padding: 0;
+}
+
+.columna-izquierda,
+.columna-derecha {
+    flex: 1;          /* Exacto 50% cada una */
+    padding: 20px;
+    overflow-y: auto; /* Scroll independiente */
+    box-sizing: border-box;
+    align-content: center;
+}
+.contenedor-botones{
+    display: flex;
+    gap: 20px; /* espacio entre botones */
+    margin-top: 20px;
+}
+.columna-derecha {
+    border-left: 1px solid #333; /* Línea divisoria sutil */
+}
+
+@media (max-width: 800px) {
+    .contenedor-principal {
+        flex-direction: column;
+        height: auto;
+    }
+}
+body {
+    font-family: Arial, sans-serif;
+    width: 100%;      /* Full ancho */
+    max-width: none;  /* Sin límite */
+    margin: 0;        /* Sin centrado */
+    padding: 20px;
+    background: black;
+    color: white;
+    box-sizing: border-box;
+}
+
+.panel-entrada {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    text-align: center;
+    font-size: 200%;
+}
+.visor-atencion {
+    background: #4ca8af;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 10px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lista-espera {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.lista-espera ul {
+    list-style: none;
+    padding: 0;
+}
+.lista-espera li {
+    background: white;
+    color: black;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 4px solid #2196F3;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+}
+button {
+    background: #2196F3;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover {
+    background: #1976D2;
+}
+input {
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    width: 250px;
+}
+.pausado {
+    background: #ccc !important;
+    pointer-events: none;
+    opacity: 0.6;
+}
+#btnPausa {
+    background: #FF9800;
+}
+#btnPausa:hover {
+    background: #F57C00;
+}
